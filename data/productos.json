@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "codigo": "ANTPRO",
+    "nombre": "Anteojos de protección",
+    "categoria": "Ferretería",
+    "precio": 8500,
+    "unidad": "unidad",
+    "imagen": "./img/ANTPRO.png"
+  },
+  {
+    "id": 2,
+    "codigo": "APLISI",
+    "nombre": "Aplicador de silicona",
+    "categoria": "Ferretería",
+    "precio": 12000,
+    "unidad": "unidad",
+    "imagen": "./img/APLISI.png"
+  },
+  {
+    "id": 3,
+    "codigo": "ARCOEX",
+    "nombre": "Arco sierra extensible",
+    "categoria": "Ferretería",
+    "precio": 15000,
+    "unidad": "unidad",
+    "imagen": "./img/ARCOEX.png"
+  },
+  {
+    "id": 4,
+    "codigo": "BIDA75",
+    "nombre": "Bisagra doble acción 75 mm",
+    "categoria": "Herrajes",
+    "precio": 5500,
+    "unidad": "par",
+    "imagen": "./img/BIDA.png"
+  },
+  {
+    "id": 5,
+    "codigo": "BIDA102",
+    "nombre": "Bisagra doble acción 102 mm",
+    "categoria": "Herrajes",
+    "precio": 6000,
+    "unidad": "par",
+    "imagen": "./img/BIDA.png"
+  },
+  {
+    "id": 6,
+    "codigo": "CANIEM12",
+    "nombre": "Canilla esférica metálica 1/2",
+    "categoria": "Sanitarios",
+    "precio": 8000,
+    "unidad": "unidad",
+    "imagen": "./img/CANIEM.png"
+  },
+  {
+    "id": 7,
+    "codigo": "CANIEM34",
+    "nombre": "Canilla esférica metálica 3/4",
+    "categoria": "Sanitarios",
+    "precio": 10000,
+    "unidad": "unidad",
+    "imagen": "./img/CANIEM.png"
+  },
+  {
+    "id": 8,
+    "codigo": "CEPAPC",
+    "nombre": "Cepillo acero",
+    "categoria": "Albañilería",
+    "precio": 7500,
+    "unidad": "unidad",
+    "imagen": "./img/CEPAPC.png"
+  },
+  {
+    "id": 9,
+    "codigo": "CERRMUE",
+    "nombre": "Cerradura para mueble",
+    "categoria": "Herrajes",
+    "precio": 12500,
+    "unidad": "unidad",
+    "imagen": "./img/CERRMUE.png"
+  },
+  {
+    "id": 10,
+    "codigo": "CUTMET",
+    "nombre": "Cuchilla cutter metálico",
+    "categoria": "Ferretería",
+    "precio": 4200,
+    "unidad": "unidad",
+    "imagen": "./img/CUTMET.png"
+  },
+  {
+    "id": 11,
+    "codigo": "JARADM",
+    "nombre": "Adaptador macho",
+    "categoria": "Jardinería",
+    "precio": 5500,
+    "unidad": "unidad",
+    "imagen": "./img/JARADM.png"
+  },
+  {
+    "id": 12,
+    "codigo": "JARC12",
+    "nombre": "Conector reforzado 1/2",
+    "categoria": "Jardinería",
+    "precio": 6500,
+    "unidad": "unidad",
+    "imagen": "./img/JARC.png"
+  },
+  {
+    "id": 13,
+    "codigo": "JARC34",
+    "nombre": "Conector reforzado 3/4",
+    "categoria": "Jardinería",
+    "precio": 8000,
+    "unidad": "unidad",
+    "imagen": "./img/JARC.png"
+  },
+  {
+    "id": 14,
+    "codigo": "JARPI6",
+    "nombre": "Pistola regulador 6 posiciones",
+    "categoria": "Jardinería",
+    "precio": 12600,
+    "unidad": "unidad",
+    "imagen": "./img/JARPI6.png"
+  },
+  {
+    "id": 15,
+    "codigo": "JARPIPLR",
+    "nombre": "Pistola plástica reforzada",
+    "categoria": "Jardinería",
+    "precio": 13000,
+    "unidad": "unidad",
+    "imagen": "./img/JARPIPLR.png"
+  },
+  {
+    "id": 16,
+    "codigo": "JARROB8",
+    "nombre": "Rociador base redonda",
+    "categoria": "Jardinería",
+    "precio": 19300,
+    "unidad": "unidad",
+    "imagen": "./img/JARROB8.png"
+  },
+  {
+    "id": 17,
+    "codigo": "NIVPOR",
+    "nombre": "Cuña nivelador",
+    "categoria": "Albañilería",
+    "precio": 2500,
+    "unidad": "bolsa",
+    "imagen": "./img/NIVPOR.png"
+  },
+  {
+    "id": 18,
+    "codigo": "PIEDAF",
+    "nombre": "Piedra de afilar",
+    "categoria": "Ferretería",
+    "precio": 3500,
+    "unidad": "unidad",
+    "imagen": "./img/PIEDAF.png"
+  },
+  {
+    "id": 19,
+    "codigo": "PITRAR",
+    "nombre": "Pitón reforzado con argolla",
+    "categoria": "Bulonería",
+    "precio": 1500,
+    "unidad": "unidad",
+    "imagen": "./img/PITRAR.png"
+  },
+  {
+    "id": 20,
+    "codigo": "PITRGA",
+    "nombre": "Pitón reforzado con gancho",
+    "categoria": "Bulonería",
+    "precio": 1500,
+    "unidad": "unidad",
+    "imagen": "./img/PITRGA.png"
+  },
+  {
+    "id": 21,
+    "codigo": "PLOCH",
+    "nombre": "Plomada trazadora chocla",
+    "categoria": "Albañilería",
+    "precio": 3000,
+    "unidad": "unidad",
+    "imagen": "./img/PLOCH.png"
+  },
+  {
+    "id": 22,
+    "codigo": "TEJMN",
+    "nombre": "Malla plástica de señalización",
+    "categoria": "Tejidos",
+    "precio": 10000,
+    "unidad": "rollo",
+    "imagen": "./img/TEJMN.png"
+  },
+  {
+    "id": 23,
+    "codigo": "TEJPLG080",
+    "nombre": "Tejido mosquitero 0.80 m",
+    "categoria": "Tejidos",
+    "precio": 12500,
+    "unidad": "rollo",
+    "imagen": "./img/TEJPLG.png"
+  },
+  {
+    "id": 24,
+    "codigo": "TEJPLG100",
+    "nombre": "Tejido mosquitero 1.00 m",
+    "categoria": "Tejidos",
+    "precio": 14500,
+    "unidad": "rollo",
+    "imagen": "./img/TEJPLG.png"
+  },
+  {
+    "id": 25,
+    "codigo": "TEJPLG120",
+    "nombre": "Tejido mosquitero 1.20 m",
+    "categoria": "Tejidos",
+    "precio": 16500,
+    "unidad": "rollo",
+    "imagen": "./img/TEJPLG.png"
+  } 
+]
