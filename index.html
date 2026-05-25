@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <title>Mazal Importaciones | Pedidos</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Mazal Importaciones</h1>
+        <p>Armá tu pedido de artículos de Ferretería</p>
+    </header>
+
+    <section class="filtros">
+
+        <input 
+            type="text" 
+            id="buscador" 
+            placeholder="Buscar producto"
+        >
+
+        <select id="filtro-categoria">
+            <option value="todos">Todas las categorías</option>
+            <option value="Albañilería">Albañilería</option>
+            <option value="Ferretería">Ferretería</option>
+            <option value="Herrajes">Herrajes</option>
+            <option value="Sanitarios">Sanitarios</option>
+            <option value="Tejidos">Tejidos</option>
+            <option value="Jardinería">Jardinería</option>
+            <option value="Bulonería">Bulonería</option>
+        </select>
+
+    </section>
+
+    <main class="contenedor-principal">
+
+        <section class="productos-container">
+
+            <h2>Productos</h2>
+
+            <div id="productos" class="productos-grid">
+
+            </div>
+
+        </section>
+
+        <aside class="carrito">
+
+            <h2>Pedido</h2>
+
+            <div id="carrito-container">
+
+            </div>
+
+            <div class="total-container">
+                <h3>Total: $<span id="total">0</span></h3>
+            </div>
+
+            <button id="boton-finalizar">
+                Finalizar pedido
+            </button>
+
+            <p class="mensaje-finalizar">
+                Completá tus datos para enviar el pedido
+            </p>
+
+        </aside>
+
+    </main>
+
+    <section class="formulario-cliente" id="seccion-formulario">
+
+        <h2>Datos del cliente</h2>
+
+        <form id="formulario-pedido">
+
+            <input type="text" id="empresa" placeholder="Nombre de la empresa" required>
+
+            <input type="text" id="contacto" placeholder="Nombre del contacto" required>
+
+            <input type="tel" id="telefono" placeholder="Teléfono" required>
+
+            <input type="email" id="email" placeholder="Email" required>
+
+            <button type="submit">
+                Enviar pedido
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Toastify -->
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <!-- JS -->
+    <script src="./js/app.js"></script>
+
+</body>
+
+</html>
